@@ -27,3 +27,7 @@
 ## 本地验证
 
 在项目根目录使用 Node.js 22.13 或更高版本和项目指定的 pnpm。首次安装执行 `pnpm install --frozen-lockfile`。运行 `pnpm run dev` 检查栏目、侧栏、正文和图片，运行 `pnpm run docs:build` 生成静态站点。构建产物在 `docs/.vitepress/dist/`。维护笔记时编辑源文件，发布时使用构建产物。
+
+## 修改后的同步
+
+笔记修改并通过本地构建和入口验证后，默认在同一次任务中完成发布。将构建产物和本指南同步至相邻的 `githubdocs/stcode-docs-new` 发布仓库，保留 Git 元数据和 GitHub 工作流，提交并推送到 `origin/main`。同时上传一份到项目既有的云端发布目录。核对 GitHub 远端提交和云端文件校验值后报告结果。用户当次另有发布安排时，按当次要求执行。
